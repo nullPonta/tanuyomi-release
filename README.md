@@ -1,12 +1,16 @@
-# 🍃 Tanuyomi（たぬヨミ）- Official Releases
+# 🍃 Tanuyomi - Official Releases
 
 <p align="center">
-  <strong>開けば、そこにあなたの書斎がある。</strong><br>
-  PCの大容量漫画・書籍・動画・PDFを、同一Wi-Fi内のスマホ・タブレット・PCのブラウザからサクサク鑑賞できる自前ホスト型メディアサーバー
+  🌐 <strong>English</strong> | <a href="./README.ja.md">日本語</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/nullPonta/tanuyomi-release/releases/latest"><img src="https://img.shields.io/github/v/release/nullPonta/tanuyomi-release?include_prereleases&label=Latest%20Release&color=2ea44f" alt="Latest Release"></a>
+  <strong>Your personal library, right in any browser on your home Wi-Fi.</strong><br>
+  A lightweight, zero-config portable media server for browsing large manga/book archives (ZIP / CBZ / PDF) and streaming videos to PCs, phones, tablets, and VR headsets.
+</p>
+
+<p align="center">
+  <a href="https://github.com/nullPonta/tanuyomi-release/releases"><img src="https://img.shields.io/github/v/release/nullPonta/tanuyomi-release?include_prereleases&label=Latest%20Release&color=2ea44f" alt="Latest Release"></a>
   <a href="https://nullponta.github.io/tanuyomi-website/"><img src="https://img.shields.io/badge/Website-Live-brightgreen" alt="Official Website"></a>
   <a href="https://ci-en.net/creator/40053"><img src="https://img.shields.io/badge/Ci--en-Official%20Creator-orange" alt="Ci-en"></a>
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-blue" alt="Platform">
@@ -14,181 +18,170 @@
 
 ---
 
-## 📌 公式リンク
+## 📌 Official Links
 
-- 🌐 **公式Webサイト (LP)**: [https://nullponta.github.io/tanuyomi-website/](https://nullponta.github.io/tanuyomi-website/)
-- 📦 **最新版ダウンロード (Releases)**: [https://github.com/nullPonta/tanuyomi-release/releases/latest](https://github.com/nullPonta/tanuyomi-release/releases/latest)
-- 📜 **全バージョン更新履歴 (Changelog)**: [https://github.com/nullPonta/tanuyomi-release/releases](https://github.com/nullPonta/tanuyomi-release/releases)
-- 🍃 **Ci-en 公式ページ（開発日誌・お知らせ）**: [https://ci-en.net/creator/40053](https://ci-en.net/creator/40053)
-- 🐛 **不具合報告・機能要望 (Issues)**: [https://github.com/nullPonta/tanuyomi-release/issues](https://github.com/nullPonta/tanuyomi-release/issues)
-
----
-
-## 📖 Tanuyomi（たぬヨミ）とは？
-
-Tanuyomi は、PC や自宅サーバーに保存してある自炊漫画・書籍（ZIP / CBZ / PDF）や動画ファイルを、同一 Wi-Fi 内のスマートフォン・タブレット・PC のブラウザから超高速・快適に閲覧・ストリーミング再生できる**自前ホスト型のメディアサーバー**です。
-
-面倒なインストール作業や外部データベースの準備は一切不要。ZIP を解凍して実行するだけで、すぐにお手元のコレクションをお気に入りの端末から楽しめます。
-
-### ✨ 主な機能と特徴
-
-- **📖 快適な見開き漫画・書籍ビューワー**:
-  - ZIP / CBZ / PDF / 各種画像（WebP, AVIF, BPG, PNG, JPG, GIF等）の直接閲覧に対応（書庫の事前解凍は不要）。
-  - 右開き・左開き・見開き合成表示に対応。表紙の単ページ判定や見開きズレ補正を自動処理。
-  - スマホのタッチスワイプやPCのキーボードショートカット（`F`で全画面、`R`で90°回転、`L`で一覧ドロワー等）で軽快に操作。
-  - サムネイル一覧ドロワーから目的のページへ瞬時にジャンプ。
-- **🎬 100コマシーンシーク付き動画プレイヤー**:
-  - 動画から100枚のシーンサムネイルを自動生成。シークバーと連動したプレビューで、見たい場面を瞬時に発見。
-  - ブラウザ標準フォーマット（MP4 / WebM / MKV 等）の軽快なストリーミング再生。
-  - 速度変更（0.5x 〜 2.0x）、全画面再生、キーボード操作に対応。
-- **💻 デスクトップGUIコントロールパネル**:
-  - サーバーの起動・停止、LAN内アクセス用IPアドレス、ポート番号をグラフィカルに表示。
-  - **「スマホ接続用QRコード」** を標準搭載。スマホのカメラでかざすだけで即座に接続できます。
-- **📁 Webファイラー＆バックグラウンド処理**:
-  - Web画面からフォルダ作成・ファイル名変更・整理が可能。
-  - PDFから高画質画像を抽出して扱いやすいZIP書庫へ自動変換。
-  - 書庫内画像の一括WebP変換など、容量削減処理をバックグラウンドジョブとして安全に実行。
-- **🚀 完全自己完結・ポータブル**:
-  - Windows版は FFmpeg / Poppler / libbpg / SQLite を内包しており、追加の外部ツール導入は一切不要。
-  - レジストリを変更せず、フォルダ移動やUSBメモリ等での持ち運びも自由です。
-- **⚡ 超高速＆省リソース**:
-  - .NET 10 + ASP.NET Core Blazor Server + SQLite WAL による超高速レスポンスと省メモリ設計。
-- **🔄 アプリ内ワンクリック自動アップデート**:
-  - 新バージョンが公開されると、設定画面からワンクリックで最新版へ安全に更新・再起動できます。
+- 🌐 **Official Website**: [https://nullponta.github.io/tanuyomi-website/](https://nullponta.github.io/tanuyomi-website/)
+- 📦 **Downloads & Changelog (GitHub Releases)**: [https://github.com/nullPonta/tanuyomi-release/releases](https://github.com/nullPonta/tanuyomi-release/releases)
+- 🐛 **Bug Reports & Feature Requests (GitHub Issues)**: [https://github.com/nullPonta/tanuyomi-release/issues](https://github.com/nullPonta/tanuyomi-release/issues)
+- 🍃 **Ci-en Official Creator Page (Devlog / Announcements, mainly in Japanese)**: [https://ci-en.net/creator/40053](https://ci-en.net/creator/40053)
 
 ---
 
-## 📦 配布パッケージ一覧
+## 📖 What is Tanuyomi?
 
-お使いの OS・環境に合わせて、[最新リリースページ](https://github.com/nullPonta/tanuyomi-release/releases/latest) よりダウンロードしてください。
+**Tanuyomi** is a self-hosted, local-first media server that lets you browse manga/book archives (`ZIP` / `CBZ` / `PDF`), image folders, and video collections stored on your PC or home server — directly from standard web browsers on PCs, smartphones, tablets, and VR headsets (such as Meta Quest) over your home Wi-Fi.
 
-| パッケージ名                                | 対象環境                             | 特徴・必要環境                                                                                     |
-| :------------------------------------------ | :----------------------------------- | :------------------------------------------------------------------------------------------------- |
-| **`tanuyomi-<version>-win-x64.zip`**        | **Windows 10 / 11 (64-bit)**         | **【推奨】** 外部ツール（FFmpeg, Poppler等）を全同梱。解凍するだけで即座に動作する完全ポータブル版 |
-| **`tanuyomi-<version>-osx-arm64.tar.gz`**   | **macOS (Apple Silicon: M1〜M4)**    | Homebrew からツールを利用（`brew install ffmpeg poppler`）                                         |
-| **`tanuyomi-<version>-linux-x64.tar.gz`**   | **Linux x64 (Ubuntu / Debian等)**    | パッケージマネージャーからツールを利用（`apt install ffmpeg poppler-utils`）                       |
-| **`tanuyomi-<version>-linux-arm64.tar.gz`** | **Linux ARM64 (Raspberry Pi 4/5等)** | 省電力な自作NAS・小型サーバー向け                                                                  |
+No installer, Docker stack, or external database setup is required. Just extract the archive, launch the app, and start reading or watching.
+
+### ✨ Key Features
+
+- **📖 Smooth Manga, Image & PDF Viewer**:
+  - Read `ZIP` / `CBZ` / `PDF` and image formats (`WebP`, `AVIF`, `BPG`, `PNG`, `JPG`, `GIF`, etc.) directly without extracting archives.
+  - Supports single-page and double-page spread modes (right-to-left & left-to-right) with automatic cover detection and spread alignment.
+  - Fast touch swipe gestures on mobile and keyboard shortcuts on PC (`F` for fullscreen, `R` for 90° rotation, `L` for thumbnail drawer, etc.).
+  - Thumbnail overview drawer for instant page jumping, plus PWA support.
+- **🎬 Video Player with 100-Scene Seek & On-Demand HLS**:
+  - Generates **100 evenly-spaced scene thumbnails** per video so you can scrub visually and jump straight to the scene you want.
+  - Plays `MP4` / `WebM` / `MKV` directly, and streams browser-unsupported containers (`AVI`, `FLV`, `WMV`, `MPEG`, `TS`, `MOV`, etc.) or incompatible codecs on demand via bundled **FFmpeg HLS**.
+  - Prefers hardware encoding (`NVENC`, `QSV`, `AMF`, `VideoToolbox`, `VA-API`, etc.) with automatic software fallback.
+  - Multi-audio track switching, playback speed control (`0.5x` – `2.0x`), fullscreen playback, and keyboard shortcuts.
+- **💻 Desktop Control Panel, Easy Connect & VR Support**:
+  - Graphical control panel displaying server status, local LAN IP address, and port (default: `5005`).
+  - Built-in **QR code connection** and mDNS (`tanuyomi.local`) so phones and tablets can connect instantly without typing URLs.
+  - Works smoothly in the built-in browser of **Meta Quest** and other VR headsets for big-screen viewing — no dedicated VR app or link cable required.
+  - Includes `--headless` / `--no-gui` console mode for servers and NAS devices.
+- **📁 Built-in Web Filer & Background Jobs**:
+  - Create folders, rename files, and organize your library directly from the web UI.
+  - Run background jobs safely with CPU load control: extract high-resolution images from PDFs into ZIP archives, batch-convert archive images to WebP, and compress or trim videos.
+- **🔒 Home LAN Security & Multilingual UI**:
+  - Optional password login, login rate limiting, and local device-approval prompt right from Settings.
+  - 100% local-only — no accounts, no cloud sync, and no telemetry.
+  - UI available in **English**, **Japanese**, and **Simplified Chinese**.
+- **🚀 Portable & Fast**:
+  - Built with .NET 10, ASP.NET Core Blazor Server, SQLite WAL, and Avalonia UI for low memory usage and snappy response times.
+  - Windows builds bundle FFmpeg, Poppler, libbpg, and SQLite. Linux builds (`x64` / `ARM64`) also bundle FFmpeg (`poppler-utils` needed only for PDF rendering).
+  - Makes zero registry changes — move the folder freely or run from portable storage.
+- **🔄 In-App One-Click Auto-Update**:
+  - Check for updates directly from Settings and apply verified updates with automatic restart.
+
+---
+
+## 📦 Download Packages
+
+Download the archive for your platform from [GitHub Releases](https://github.com/nullPonta/tanuyomi-release/releases).
+
+| Package                                     | Platform                              | Approx. Size | Notes & Requirements                                                                 |
+| :------------------------------------------ | :------------------------------------ | :----------- | :----------------------------------------------------------------------------------- |
+| **`tanuyomi-<version>-win-x64.zip`**        | **Windows 10 / 11 (64-bit)**          | ~149 MB      | **Recommended** — Bundles FFmpeg, Poppler, libbpg & SQLite; unzip and run            |
+| **`tanuyomi-<version>-osx-arm64.tar.gz`**   | **macOS (Apple Silicon: M1–M4)**      | ~80 MB       | Uses Homebrew tools (`brew install ffmpeg poppler`)                                  |
+| **`tanuyomi-<version>-linux-x64.tar.gz`**   | **Linux x64 (Ubuntu / Debian, etc.)** | ~151 MB      | **FFmpeg bundled** (install `poppler-utils` for PDF rendering)                       |
+| **`tanuyomi-<version>-linux-arm64.tar.gz`** | **Linux ARM64 (Raspberry Pi 4/5, etc.)** | ~140 MB   | **FFmpeg bundled** (install `poppler-utils` for PDF rendering)                       |
 
 > [!TIP]
-> アプリの更新メタデータファイル `version.json` は、アプリ内自動アップデート機能（`AppUpdateService`）が自動参照するためのファイルです。通常の手動インストールではダウンロード不要です。
+> `version.json` in each release is metadata used automatically by the in-app updater (`AppUpdateService`). You do not need to download it for manual installation.
 
 ---
 
-## 🚀 クイックスタート
+## 🚀 Quick Start
 
-### 1. ダウンロードと展開
-1. [Releases の最新版](https://github.com/nullPonta/tanuyomi-release/releases/latest) から、お使いのOSに合ったアーカイブ（Windowsなら `*-win-x64.zip`）をダウンロードします。
-2. 任意の作業フォルダ（例: `C:\Tools\Tanuyomi\` やデスクトップ）に展開します。
-   - ※`C:\Program Files\` などの管理者権限が必要なフォルダは避けてください（同フォルダ内の `workingData/` に設定やキャッシュを保存するため）。
+### 1. Download & Extract
+1. Download the package for your OS from [GitHub Releases](https://github.com/nullPonta/tanuyomi-release/releases).
+2. Extract it to any writable folder (e.g., `C:\Tools\Tanuyomi\` or your Desktop).
+   - Avoid protected system folders such as `C:\Program Files\` because settings and caches are stored in `workingData/` next to the executable.
 
-### 2. 起動
-- **Windows**: 展開したフォルダ内の **`tanuyomi.exe`** をダブルクリックして実行します（GUI コントロールパネルが立ち上がります）。
-- **macOS / Linux**: ターミナルで展開ディレクトリに移動し、実行権限を付与して起動します。
+### 2. Launch
+- **Windows**: Double-click **`tanuyomi.exe`** to open the desktop control panel.
+- **macOS / Linux**: Open a terminal in the extracted folder, grant execute permission if needed, and launch:
   ```bash
   chmod +x ./tanuyomi
   ./tanuyomi
   ```
+  For headless servers or NAS devices without a GUI, pass `--headless` (or `--no-gui`):
+  ```bash
+  ./tanuyomi --headless
+  ```
 
-### 3. PC のブラウザで利用開始
-- 自動的にブラウザが立ち上がるか、またはブラウザを開いて `http://localhost:5005` にアクセスします。
-- 画面上部の「設定」（または初回起動ダイアログ）から、漫画や動画が保存されているフォルダを**「基準フォルダ」**として追加してください。サムネイルの自動生成が始まり、すぐに鑑賞できます。
+### 3. Open in Your PC Browser
+- Your default browser opens automatically, or visit `http://localhost:5005`.
+- Open **Settings** (or the first-run dialog) and add your manga/video folder as a **root folder**. Thumbnail generation starts automatically.
 
-### 4. スマホ・タブレットからアクセス
-1. スマホやタブレットを、PCと同じ自宅の Wi-Fi（LAN）に接続します。
-2. Windows の GUI パネルに表示されている **「スマホ接続用QRコード」** をスマホのカメラで読み取ります（または画面に表示されたローカルURL `http://192.168.x.x:5005` をスマホのブラウザに入力）。
-3. 専用アプリのインストールは不要です。Safari や Chrome などの標準ブラウザですぐにライブラリが開きます！
-
----
-
-## 🔄 アップデート方法
-
-### 方法A: アプリ内自動アップデート（推奨）
-1. Tanuyomi の画面右上または「設定」→「保守・詳細」の **「更新を確認」** をクリックします。
-2. 新バージョンが検知されたら **「今すぐアップデート」** をクリックします。
-3. 自動的に安全なダウンロード・検証・ファイル置換・再起動が行われます。
-
-### 方法B: 手動上書きアップデート
-1. 実行中の Tanuyomi を停止します（GUI ウィンドウを閉じるか、Web画面の「設定」→「一般」→「🛑 サーバーを停止」）。
-2. 新しいバージョンの ZIP / tar.gz を展開し、既存のフォルダへ上書きコピーします。
-   - 設定・お気に入り・読書履歴（`workingData/tanuyomi.db`）やサムネイルキャッシュはそのまま自動で引き継がれます。
-3. 再度 `tanuyomi.exe`（Linux/Macは `./tanuyomi`）を起動します。
+### 4. Connect from Phones, Tablets, or VR Headsets
+1. Connect your phone, tablet, or VR headset (such as Meta Quest) to the same home Wi-Fi (LAN) as the host PC.
+2. Scan the **QR code** shown in the desktop control panel, or open `http://tanuyomi.local:5005` / `http://192.168.x.x:5005` in your browser.
+3. No dedicated app installation required — Safari, Chrome, and VR built-in browsers work out of the box!
 
 ---
 
-## ⚠️ よくある質問・注意事項 (FAQ)
+## 🔄 How to Update
+
+### Option A: In-App Auto-Update (Recommended)
+1. In Tanuyomi, go to **Settings → Maintenance & Advanced** and click **Check for Updates**.
+2. When a new version appears, click **Update Now**.
+3. The app downloads, verifies (SHA-256), replaces files, and restarts automatically.
+
+### Option B: Manual Overwrite
+1. Stop the running Tanuyomi instance (close the desktop control panel, or click **Stop Server** under **Settings → General**).
+2. Extract the new release archive and overwrite the files in your existing folder.
+   - Your settings, favorites, reading progress (`workingData/tanuyomi.db`), and thumbnail caches are preserved automatically.
+3. Launch `tanuyomi.exe` (or `./tanuyomi` on macOS / Linux) again.
+
+---
+
+## ⚠️ FAQ
 
 <details>
-<summary><strong>Q. Windows SmartScreen（「WindowsによってPCが保護されました」）が表示されます</strong></summary>
+<summary><strong>Q. Windows SmartScreen ("Windows protected your PC") appears on first launch</strong></summary>
 
-個人開発のオープンソースバイナリのため、高額な商用EVコードサイニング証明書による署名を行っていません。悪意のあるソフトウェアではありませんのでご安心ください。  
-**「詳細情報」をクリックし、現れた「実行」ボタンを選択** して起動してください。
+Tanuyomi is solo-developed freeware and is not signed with an expensive commercial EV code-signing certificate. It is not malicious software, and you can verify file integrity using the SHA-256 checksums published in `version.json` and the GitHub Release asset digests.  
+Click **More info**, then click **Run anyway** to start the app.
 </details>
 
 <details>
-<summary><strong>Q. スマホやタブレットから接続できません</strong></summary>
+<summary><strong>Q. I cannot connect from my phone or tablet</strong></summary>
 
-以下の点をご確認ください：
-1. **Wi-Fi の確認**: PC とスマホが同じルーターの Wi-Fi（LAN）に接続されているか確認してください（ゲストWi-Fi等のプライバシーセパレーター機能が有効な場合は接続できないことがあります）。
-2. **Windows ファイアウォール**: 初回起動時に Windows Defender ファイアウォールのダイアログが表示された場合は、「プライベート ネットワーク」にチェックを入れてアクセスを許可してください。
-3. **ネットワーク設定**: Tanuyomi の設定画面（`/settings`）で「ネットワーク公開範囲」が「同じネットワーク（LAN）の端末からの接続を許可」になっているかご確認ください。
+Please check the following:
+1. **Same Wi-Fi**: Ensure your PC and mobile device are connected to the same router/LAN (guest Wi-Fi with AP/client isolation blocks local connections).
+2. **Windows Firewall**: Allow access on **Private networks** when prompted on first launch.
+3. **Network Scope**: In **Settings**, make sure the server listen scope is set to allow LAN devices on the same network.
 </details>
 
 <details>
-<summary><strong>Q. インターネット経由で外出先からもアクセスできますか？</strong></summary>
+<summary><strong>Q. Can I access Tanuyomi remotely from outside my home network?</strong></summary>
 
-Tanuyomi は**家庭内プライベートネットワーク（LAN）での利用を想定**して設計されており、ログイン認証機能を持っていません。  
-ルーターのポート開放（ポートマッピング）によるインターネットへの直接公開は**セキュリティ上大変危険ですので絶対に行わないでください**。  
-外出先から利用したい場合は、**Tailscale** や **WireGuard** などの安全なメッシュVPNを導入し、VPN経由でアクセスすることを強く推奨します。
+Tanuyomi is designed primarily for **private home LANs**. You can enable password login, login rate limiting, and local device approval from Settings, **however you should never expose it directly to the public internet via router port forwarding**.  
+If you need remote access, use a secure mesh VPN such as **Tailscale** or **WireGuard**.
 </details>
 
 <details>
-<summary><strong>Q. macOS / Linux で動画サムネイルや PDF が表示されません</strong></summary>
+<summary><strong>Q. Video thumbnails or PDFs are not showing on Linux / macOS</strong></summary>
 
-Windows版と異なり、macOS および Linux 版には FFmpeg や Poppler などの外部バイナリを同梱していません。お使いのシステムのパッケージマネージャーから導入してください。
-- **macOS**: `brew install ffmpeg poppler`
-- **Ubuntu / Debian**: `sudo apt update && sudo apt install -y ffmpeg poppler-utils`
-- **Arch Linux**: `sudo pacman -S ffmpeg poppler`
+- **Linux (`x64` / `ARM64`)**: **FFmpeg is already bundled**, so video thumbnails and HLS playback work out of the box. Install `poppler` only if you need PDF rendering:
+  - **Ubuntu / Debian**: `sudo apt update && sudo apt install -y poppler-utils`
+  - **Arch Linux**: `sudo pacman -S poppler`
+- **macOS (Apple Silicon)**: Both FFmpeg and Poppler need to be installed separately via Homebrew:
+  - **macOS**: `brew install ffmpeg poppler`
 </details>
 
 ---
 
-## 💬 フィードバック・コミュニティ
+## 💬 Feedback & Community
 
-バグ報告、新機能のご要望、動作確認のご連絡などはお気軽にどうぞ！
+Bug reports, feature requests, and feedback are always welcome!
 
-- **不具合報告・改善要望**: [GitHub Issues](https://github.com/nullPonta/tanuyomi-release/issues)
-- **開発進捗・お問い合わせ**: [Ci-en 公式クリエイターページ](https://ci-en.net/creator/40053)
-
----
-
-## 📜 ライセンス・クレジット
-
-- **同梱・利用サードパーティソフトウェア**:
-  - [FFmpeg](https://ffmpeg.org/) (GPL v3+)
-  - [Poppler](https://poppler.freedesktop.org/) (GPL v2/v3)
-  - [libbpg](https://bellard.org/bpg/) (LGPL v2.1+ / BSD)
-  - [SQLite](https://www.sqlite.org/) (Public Domain)
+- **Bug Reports & Feature Requests**: [GitHub Issues](https://github.com/nullPonta/tanuyomi-release/issues)
+- **Devlog & Inquiries (mainly in Japanese)**: [Ci-en Official Creator Page](https://ci-en.net/creator/40053)
 
 ---
 
-<details>
-<summary><strong>🌐 English Summary (Click to expand)</strong></summary>
+## 📜 License & Credits
 
-### About Tanuyomi
-**Tanuyomi** is a lightweight, high-performance self-hosted media server designed to browse your manga archives (ZIP/CBZ/PDF) and stream videos directly from your PC to smartphones, tablets, and computers within your local Wi-Fi network—all via standard web browsers.
-
-- **Fast & Responsive**: Powered by .NET 10 Blazor Server & SQLite WAL.
-- **Portable**: No installation required. Just unzip and run.
-- **Feature-Rich**: Double-page spread manga viewer, 100-scene video seek bar, built-in desktop control panel with QR code connection, web filer, and background conversion jobs.
-- **Cross-Platform**: Binaries available for Windows (x64), macOS (Apple Silicon), and Linux (x64 / ARM64).
-
-### Download
-Download the latest binaries from [GitHub Releases](https://github.com/nullPonta/tanuyomi-release/releases/latest).
-
-### Quick Start
-1. Download and extract the archive for your operating system.
-2. Run `tanuyomi.exe` (Windows) or `./tanuyomi` (macOS/Linux).
-3. Open `http://localhost:5005` in your browser and register your media folder under "Settings".
-4. To connect from your mobile device, make sure it's on the same Wi-Fi and simply scan the QR code displayed in the desktop control panel.
-
-</details>
+- **Tanuyomi itself**:
+  - **Freeware (closed-source / proprietary)** for personal, non-commercial use.
+  - 100% local-only — no accounts, no cloud features, and no telemetry. See the bundled `LICENSE.txt` for full terms.
+- **Bundled / Used Third-Party OSS**:
+  - [FFmpeg](https://ffmpeg.org/) (`LGPL-3.0-or-later`)
+  - [Poppler](https://poppler.freedesktop.org/) (`GPL v2/v3`)
+  - [libbpg](https://bellard.org/bpg/) (`LGPL v2.1+ / BSD`)
+  - [hls.js](https://github.com/video-dev/hls.js/) (`Apache-2.0`)
+  - [SQLite](https://www.sqlite.org/) (`Public Domain`)
+- Full license notices and texts are included in the bundled `licenses` folder and in-app under `/docs`.
